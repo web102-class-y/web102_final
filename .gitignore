@@ -1,0 +1,15 @@
+node_modules
+dist
+dist-ssr
+*.local
+
+# environment — holds your Supabase keys
+.env
+
+# editor / os
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.log
+npm-debug.log*
